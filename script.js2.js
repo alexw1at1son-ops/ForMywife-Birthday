@@ -1,0 +1,1 @@
+document.getElementById('open').onclick=()=>{document.getElementById('letter').classList.remove('hidden');};
